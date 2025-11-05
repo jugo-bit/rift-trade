@@ -1,0 +1,20 @@
+version: '3.8'
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    volumes:
+      - ./rlt-backend:/app
+    ports:
+      - "4000:4000"
+    environment:
+      - NODE_ENV=development
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    volumes:
+      - ./rlt-frontend:/app
+    ports:
+      - "5173:5173"

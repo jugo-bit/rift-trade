@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rlt-black: #0B0B0C;
+  --rlt-violet: #6B21A8;
+  --rlt-gold: #D4AF37;
+}
+
+body { @apply bg-[var(--rlt-black)] text-white; }
+
+/* small helpers */
+.header-gradient { background: linear-gradient(90deg, rgba(107,33,168,0.12), rgba(212,175,55,0.06)); }
+.btn-gold { background: linear-gradient(180deg, rgba(212,175,55,0.95), rgba(180,140,30,0.95)); color: black; }
